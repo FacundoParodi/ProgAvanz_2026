@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpaceX Launches — TP4 VanillaJS SPA</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#/" class="brand" aria-label="Ir al inicio">
+          <span class="brand-badge" aria-hidden="true">SX</span>
+          <span class="brand-text">
+            <strong>SpaceX Launches</strong>
+            <small>TP4 · SPA en VanillaJS</small>
+          </span>
+        </a>
+        <p class="api-note" title="El enlace original api.spacexdata.com/v5/launches no se encuentra disponible (HTTP 522)">
+          Fuente activa: Launch Library 2 (SpaceX)
+        </p>
+      </div>
+    </header>
+
+    <main id="app" class="container main-content" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          Programación Avanzada — Trabajo Práctico 4 (VanillaJS + Vite + CSS puro).
+        </p>
+        <p class="footer-note">
+          Nota: El endpoint original de la consigna (<code>api.spacexdata.com/v5/launches</code>)
+          no estaba disponible (HTTP 522), por lo que se utiliza la API pública
+          <strong>Launch Library 2 (The Space Devs)</strong> filtrada por SpaceX, que cumple la misma función.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+explicacion_y_plan_tp4.md
+resumen_estudio_tp4.md
+
+

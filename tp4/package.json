@@ -1,0 +1,15 @@
+{
+  "name": "tp4-spacex-spa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Trabajo Práctico 4 - SPA en VanillaJS para visualizar lanzamientos de SpaceX",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
