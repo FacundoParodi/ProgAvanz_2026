@@ -1,0 +1,13 @@
+{
+  "name": "tp5-flybondi-dev-challenge",
+  "version": "1.0.0",
+  "description": "TP5 ProgAvanz - Buscador accesible de viajes ida y vuelta para Nelsona (flybondi/dev-challenge) con 0 dependencias externas.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

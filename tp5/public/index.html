@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vacaciones para Nelsona — Buscador de viajes hasta $800</title>
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <div class="brand-badge" aria-hidden="true">Flybondi Challenge · TP5</div>
+        <h1>¿A dónde podés viajar con hasta $800?</h1>
+        <p class="subtitle">
+          Elegí tus próximas vacaciones ida y vuelta en muy pocos clics. Mirá a dónde ir,
+          cuánto sale, qué día salís y por cuánto tiempo, y revisá cuántos lugares libres hay
+          por si se suman Víctor, Valentina y Adriana.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="filters-panel" aria-label="Filtros de búsqueda">
+        <div class="filters-grid">
+          <div class="control-group">
+            <label for="origin-select" class="control-label">1. ¿Desde dónde salís?</label>
+            <select id="origin-select" class="control-select">
+              <option value="ALL">Desde cualquier origen</option>
+            </select>
+          </div>
+
+          <fieldset class="control-group passengers-fieldset">
+            <legend class="control-label">2. ¿Cuántas personas viajan?</legend>
+            <div class="passengers-buttons" role="group" aria-label="Cantidad de viajeros">
+              <button type="button" class="pax-btn is-active" data-passengers="1" aria-pressed="true">
+                1 <span class="pax-hint">Solo vos</span>
+              </button>
+              <button type="button" class="pax-btn" data-passengers="2" aria-pressed="false">
+                2 <span class="pax-hint">Viajeros</span>
+              </button>
+              <button type="button" class="pax-btn" data-passengers="3" aria-pressed="false">
+                3 <span class="pax-hint">Viajeros</span>
+              </button>
+              <button type="button" class="pax-btn" data-passengers="4" aria-pressed="false">
+                4 <span class="pax-hint">Familia</span>
+              </button>
+            </div>
+          </fieldset>
+
+          <div class="control-group">
+            <label for="tag-select" class="control-label">3. ¿Algún gusto? (opcional)</label>
+            <select id="tag-select" class="control-select">
+              <option value="">Todos los paisajes</option>
+              <option value="Sierras">Sierras</option>
+              <option value="Montaña">Montaña</option>
+              <option value="Mar">Mar</option>
+              <option value="Ciudad">Ciudad</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="secondary-controls">
+          <label class="checkbox-control" for="group-cap-checkbox">
+            <input type="checkbox" id="group-cap-checkbox" />
+            <span>Aplicar tope de $800 para todo el grupo</span>
+          </label>
+
+          <div class="sort-control">
+            <label for="sort-select" class="sort-label">Ordenar opciones:</label>
+            <select id="sort-select" class="control-select sort-select">
+              <option value="price">Menor precio</option>
+              <option value="nights">Más noches</option>
+              <option value="date">Fecha más cercana</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section id="summary-bar" class="summary-bar" aria-live="polite"></section>
+
+      <section id="results-root" class="results-root" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p id="dataset-note" class="footer-note">
+          Los precios se muestran con el símbolo "$" tal como figuran en el dataset oficial del desafío.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
