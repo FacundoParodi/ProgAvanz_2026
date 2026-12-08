@@ -1,0 +1,26 @@
+services:
+  # Servicio de base de datos PostgreSQL corriendo en Docker
+  db:
+    image: postgres:16-alpine
+    container_name: tp6-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-users_db}
+    # Mapeo puerto_host:puerto_contenedor (5433 por defecto para evitar choques con PostgreSQL nativo en 5432)
+    ports:
+      - "${DB_PORT:-5433}:5432"
+    # Volumen persistente para conservar los datos + script inicial de creación de tablas
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    # Verificación periódica para saber cuándo PostgreSQL ya acepta conexiones
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-users_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:

@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.log
+.DS_Store
+*.local
+explicacion_y_plan_tp6.md
+resumen_estudio_tp6.md
